@@ -30,10 +30,10 @@ if (subscriberCountNodes.length) {
       if (!formattedSubscriberCount) return;
       subscriberCountNodes.forEach((node) => {
         node.textContent = formattedSubscriberCount;
-        node.closest("[data-youtube-audience]")?.setAttribute("data-live", "true");
+        node.closest("[data-youtube-audience]")?.removeAttribute("hidden");
       });
     })
     .catch(() => {
-      // Keep the server-rendered fallback so the page remains complete offline.
+      // Leave the count hidden if YouTube is unavailable.
     });
 }

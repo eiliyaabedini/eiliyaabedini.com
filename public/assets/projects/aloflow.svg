@@ -1,0 +1,21 @@
+<svg viewBox="0 0 480 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <radialGradient id="signal">
+      <stop stop-color="#226c5e"/><stop offset="1" stop-color="#0b3436"/>
+    </radialGradient>
+    <path id="voice" d="M-227-3V3M-214-9V9M-201-6V6M-188-22V22M-175-16V16M-162-36V36M-149-50V50M-136-31V31M-123-22V22M-110-12V12M-97-26V26M-84-5V5"/>
+  </defs>
+  <rect width="480" height="300" fill="url(#signal)"/>
+  <g transform="translate(240 150)" fill="none">
+    <g stroke="#86f2c6">
+      <circle r="82" opacity=".4"/><circle r="105" opacity=".26"/><circle r="132" opacity=".17"/>
+      <circle r="166" opacity=".12"/><circle r="210" opacity=".09"/>
+      <g stroke-width="6" stroke-linecap="round">
+        <use href="#voice"/><use href="#voice" transform="scale(-1 1)"/>
+      </g>
+    </g>
+    <circle r="62" fill="#a2f6d1"/>
+    <path d="M-25-30Q-18-35-14-29L-6-16Q-4-12-9-8L-14-4Q-7 9 5 14L10 8Q13 4 18 7L30 15Q34 18 31 24C26 34 17 35 6 30C-13 22-27 6-32-14Q-34-24-25-30" fill="#103f3a"/>
+    <path d="M6-29Q26-26 29-6M6-17Q15-15 17-6" stroke="#103f3a" stroke-width="5" stroke-linecap="round"/>
+  </g>
+</svg>
